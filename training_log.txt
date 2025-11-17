@@ -1,0 +1,4 @@
+Episode: 0, Total Reward: -5760, Waves Reached: 0
+Episode: 0, Total Reward: -23.5, Waves Reached: 1
+Episode: 1, Total Reward: 2, Waves Reached: 1
+Episode: 2, Total Reward: 4, Waves Reached: 1
